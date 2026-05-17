@@ -1,0 +1,54 @@
+css
+/*styles.css*/
+body {
+        background-color: #000000;
+}
+.myTable {
+        border: 1px solid #ff0000;
+        width: 95%;
+        margin: 0 auto; /*Align center */
+        border-collapse:collaspe; /* Remove cellspacing */
+        padding: 5px; /* cellingpadding */
+}
+h1 {
+        color: #f9fbf9;
+}
+h1 {
+        text-align: center;
+        color: #868b8d;
+}
+.td-heading {
+        /* Your styles for special td elements */
+        background-color: #40dddd; /* Example background color */
+        text-align: left; /* Example text alignment */
+        padding: 5px; /* Example padding */
+}
+.td-odd {
+        /* Your styles for special td elements */
+        background-color: #9f3256; /* Example background color */
+        text-align: left; /* Example text alignment */
+        padding: 1px; /* Example padding */
+}
+.td-even {
+        /* Your styles for special td elements */ 
+        backgroud-color: #8c9cab; /* Example background color */
+        text-align: left; /*Example text alignment */
+        padding: 1px; /* Example padding */
+}
+.footer-td {
+        background-color: #b3bac1;
+        font-size: 10px;
+        color: #608caf;
+        font-weight: bold; /* Bold */
+        font-style: italic; /* Italic */
+}
+a{
+        color:white; /* Default color */
+        text-decoration: none; / * Remove underline */
+        background-color: transparent; /* Transparent background */
+        transition: background-color 0.5s ease; /*Smooth transition */
+}
+a:hover {
+        color: darkgreen; /* Color on hover */
+        background-color: black; /*Background color on hover */
+}
